@@ -1,0 +1,16 @@
+# Driver-module list for Driver-for-Cact-x86_64.
+#
+# One repository name per line; the "-for-Cact-x86_64" suffix is implied, so
+# "AHCI" means ../AHCI-for-Cact-x86_64.  Blank lines and everything after a '#'
+# are ignored.
+#
+# These are the non-network kernel modules — the network set travels in
+# netdrvrepo (Network-for-Cact-x86_64) on its own boot module, and everything
+# else rides here as the `drvrepo` Multiboot2 module (/dev/drvrepo).  The two
+# lists together must cover every entry of CactBridge's drivers.list.
+AHCI
+NVMe
+Intel-HDA
+EXT4
+FAT32
+USB-storage

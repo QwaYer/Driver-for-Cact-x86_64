@@ -1,0 +1,2 @@
+option('kern_root', type: 'string', value: '../CactKernel-x86_64',
+  description: 'Kernel source tree holding tools/cact_sign.py, relative to this repo or absolute')
