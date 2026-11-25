@@ -59,7 +59,8 @@ It has the same ustar + zstd shape as `firmrepo.tar.zst`, with every module
 under `usr/lib/modules/`, so the boot loader hands it over as one Multiboot2
 module. The kernel streams a single member out of `/dev/drvrepo` when a module is
 asked for — a bare name is enough (`modload ahci.cctk`), no extraction to disk
-needed.
+needed. To extract by hand, pipe the node in (the zstd CLI refuses a character
+device as a named input): `cat /dev/drvrepo | zstd -dc | tar -x - usr/lib/modules/<mod>.cctk`.
 
 ## 🗂️ Layout
 
