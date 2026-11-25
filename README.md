@@ -57,8 +57,8 @@ meson configure build-meson -Dkern_root=/path/to/CactKernel-x86_64
 The archive is built at the repository root and is a build product (gitignored).
 It has the same ustar + zstd shape as `firmrepo.tar.zst`, with every module
 under `usr/lib/modules/`, so the boot loader hands it over as one Multiboot2
-module and `firmextr` can stream a single member out of `/dev/drvrepo` on
-demand.
+module and `zstd -dc /dev/drvrepo | tar -x - usr/lib/modules/<mod>.cctk` streams
+a single member out of it on demand.
 
 ## 🗂️ Layout
 
