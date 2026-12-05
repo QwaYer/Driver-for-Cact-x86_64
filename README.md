@@ -22,6 +22,8 @@
 | [`AHCI-for-Cact-x86_64`](../AHCI-for-Cact-x86_64) | `ahci.cctk` | PCI storage |
 | [`NVMe-for-Cact-x86_64`](../NVMe-for-Cact-x86_64) | `nvme.cctk` | PCI storage |
 | [`Intel-HDA-for-Cact-x86_64`](../Intel-HDA-for-Cact-x86_64) | `hda_audio.cctk` | PCI audio |
+| [`Intel-GPU-for-Cact-x86_64`](../Intel-GPU-for-Cact-x86_64) | `i915.cctk` | PCI display |
+| [`Virtio-gpu-for-Cact-x86_64`](../Virtio-gpu-for-Cact-x86_64) | `virtio_gpu.cctk` | virtio display |
 | [`EXT4-for-Cact-x86_64`](../EXT4-for-Cact-x86_64) | `ext4.cctk` | filesystem |
 | [`FAT32-for-Cact-x86_64`](../FAT32-for-Cact-x86_64) | `fat32.cctk` | filesystem |
 | [`USB-storage-for-Cact-x86_64`](../USB-storage-for-Cact-x86_64) | `usb_storage.cctk` | USB storage |

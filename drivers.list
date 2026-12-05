@@ -12,6 +12,7 @@ AHCI
 NVMe
 Intel-HDA
 Intel-GPU
+Virtio-gpu
 EXT4
 FAT32
 USB-storage
