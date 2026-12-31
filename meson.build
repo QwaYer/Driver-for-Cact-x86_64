@@ -86,7 +86,7 @@ foreach _repo : _driver_repos
     'echo "drvrepo: driver repository not found: $d" >&2; exit 1; fi; ' +
     'if [ ! -f "$d/build-meson/build.ninja" ]; then ' +
     'meson setup "$d/build-meson" "$d" --cross-file "$d/cross/x86_64-cact-clang.ini" ' +
-    _opts + '; else meson configure "$d/build-meson" ' + _opts + ' > /dev/null; fi; ' +
+    _opts + '; else meson setup --reconfigure "$d/build-meson" "$d" ' + _opts + ' > /dev/null; fi; ' +
     ninja.full_path() + ' -C "$d/build-meson" || exit 1; ' +
     'if ! compgen -G "$d/build-meson/*.cctk" > /dev/null; then ' +
     'echo "drvrepo: no .cctk built by $d" >&2; exit 1; fi; ' +
