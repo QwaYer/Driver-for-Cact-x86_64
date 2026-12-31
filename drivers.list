@@ -13,6 +13,7 @@ NVMe
 Intel-HDA
 Intel-GPU
 Virtio-gpu
+Simpledrm
 EXT4
 FAT32
 USB-storage
